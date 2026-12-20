@@ -5,8 +5,8 @@ import os
 
 
 LINE = (
-    "★★★★★: Its 6:30 shriek ended my snooze-button negotiations; "
-    "now I obey a glowing plastic tyrant before coffee."
+    "★★★★★ Would recommend: snooze doesn't cancel the 6:30 shriek, "
+    "it refinances it — bedside glow included, mercy excluded."
 )
 
 

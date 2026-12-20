@@ -7,13 +7,15 @@
 Writes one line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`)
 for make.fun's "Funniest One-Line Alarm Clock Review" bounty:
 
-> ★★★★★: Its 6:30 shriek ended my snooze-button negotiations; now I obey a glowing plastic tyrant before coffee.
+> ★★★★★ Would recommend: snooze doesn't cancel the 6:30 shriek, it refinances it — bedside glow included, mercy excluded.
 
 ## Why it works
 
-It reads as a product review (star rating up front), is specific to
-this clock (6:30 shriek, snooze button, bedside glow), and lands the
-twist that the reviewer now obeys the clock.
+It reads unmistakably as a product review (star rating plus "Would
+recommend"), is specific to this clock (snooze button, 6:30 shriek,
+bedside glow), and twists snooze into a loan that gets refinanced
+rather than cancelled — with "mercy excluded" as the closing punch.
+No wasted words, no stock Monday gag.
 
 ## Run
 
